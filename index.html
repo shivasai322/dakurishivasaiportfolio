@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Dakuri Shiva Sai Portfolio</title>
+
+    <meta name='viewport' content='width=device-width, inital-scale=1.0'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="https://kit.fontawesome.com/875653427e.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div id="header">
+
+    <div class="container">
+        <nav>
+            <!-- <img src="./images/download.jpeg" class="logo"> -->
+            <ul id="sidemenu">
+                <li class="menu"><a href="#header">Home</a> </li>
+                <li class="menu"><a href="#about">About</a> </li>
+                <li class="menu"><a href="#projects">Projects</a> </li>
+
+                <li class="menu"><a href="#Resume">Resume</a> </li>
+                <li class="menu"><a href="#contact">Contact</a></li>
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header-text"> 
+
+            <h1><br><br>Hey..!<span class="emoji">🖐</span><br>I'm <span>DAKURI SHIVA SAI</span></h1>          
+        </div>
+    </div>
+</div>
+<!----------------about-------------->  
+<div id="about">
+    <div id="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="./images/shiva.jpeg" alt="">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1><br>
+                <p>
+
+                Hello! I’m <span class="namee">Dakuri Shiva Sai </span>  from Hyderabad, Telangana, a recent B.Tech graduate in Information Technology 
+                <br>
+                from MRCE. I’m passionate about software development and love turning ideas into functional and efficient
+                <br>
+                solutions. I enjoy exploring new technologies, improving my problem-solving skills, and learning continuously.
+                <br>
+                As a quick learner and team player, I’m eager to begin my journey as a software engineer and contribute to 
+                <br>
+                creating innovative digital experiences.
+                <br>
+                <br>
+                Beyond academics, I enjoy engaging in activities that fuel my creativity and enthusiasm:
+                <br>
+                <br>
+
+                
+                    <ul>
+                        <li>Playing Badminton</li><br>
+                        <li>Cooking</li><br>
+                        <li>Photography</li><br>
+                        <li>Travelling</li><br>
+                    </ul>
+                </p>
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+
+                    <p class="tab-links active" onclick="opentab('Certificates')"> Certificates</p>
+                </div>
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>Technical Skills</span><br>Python, C, Java, DBMS, Data Structures</li>
+                        <li><span>Frontend Technologies</span><br>HTML, CSS</li>
+                        <li><span>Behavioural Skills</span><br>Leadership, Team Player, Effective Communication</li>
+                    </ul>
+
+                </div>
+                
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2021-2025  (7.0 CGPA 2025)</span><br>B.Tech in Information Technology<br>Malla Reddy College of Engineering</li>
+                        <li><span>2021 (78.8%marks)</span><br>Intermediate in MPC<br> Masterminds Junior College</li>
+                        <li><span>2019 (8.5 GPA)</span><br>Secondary School Education<br> Sri Vani High School</li>
+                    </ul>
+
+                </div>
+
+                <div class="tab-contents" id="Certificates">
+                    <ul>
+                        <li>National Skill Development Cooperation (NSDC) - (2024)</li>
+                        <br>
+                        <li>Python Web Developer from Infosys (ICT-CSR) - (2025)</li>
+                        <br>
+                        <li>Artificial Intelligence Foundation Certificate from Infosys Springboard - (2024) </li>
+                    </ul>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div> 
+<!-------------------projects------------------>
+<div id="projects" >
+    <div class="container">
+        <h1 class="sub-title">Projects</h1><br>
+        <div class="projects-list">
+            
+            <div>
+                <h2>Automated Android malware detection using optimal ensemble learning approach for cybersecurity</h2><br>
+                <!-- <p>This project introduces a novel approach to securing user access on online platforms by replacing conventional alphanumeric passwords with image-based authentication. The method enhances security by leveraging human cognitive strengths in recognizing images over text, making it both user-friendly and resistant to common password attacks.</p> -->
+                <!-- <a href="https://github.com/Sohan-Meghraj">Learn more</a> -->
+                 <p>machine learning-based project that identifies malicious Android apps automatically. It uses ensemble learning, which combines multiple ML models (like Random Forest, XGBoost, and SVM) to improve detection accuracy and reduce false positives. The system extracts key features from APK files such as permissions, API calls, and network behavior for analysis. This approach strengthens cybersecurity by providing faster, more reliable malware detection compared to traditional signature-based methods.</p>
+            </div>
+            <div>
+                <h2>Characterizing early reviewers to enhance e-commerce marketing</h2><br>
+                <!-- <p>A talking dictionary using Python is an interactive application that allows users to enter any English word and hear its meaning spoken aloud. It uses the PyDictionary library to fetch definitions and the pyttsx3 library for text-to-speech conversion. This tool is helpful for improving vocabulary, pronunciation, and accessibility. It's especially useful for students, language learners, and visually impaired users.</p> -->
+                <!-- <a href="https://github.com/Sohan-Meghraj/Talking_Dictionary.git">Learn more</a> -->
+                 <p>Characterizing Early Reviewers to Enhance E-commerce Marketing is a data-driven project that analyzes the behavior and impact of early product reviewers on e-commerce platforms. It uses machine learning and data analytics to identify patterns in reviewer profiles, sentiments, and influence levels. By understanding these early reviewers, businesses can predict product success, target influential users, and design smarter marketing strategies. This approach helps improve customer engagement and sales performance in competitive online markets.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!------------------------Resume---------------------->
+<div id="Resume">
+    <div class="container">
+        <h1 class="sub-title">My Resume</h1>
+<br>
+<br>
+<br>
+
+
+        <a href="./images/DAKURI SHIVA SAI.pdf"  download class="btn ">Download CV</a>
+        <!-- <img class="resume" src="./images/download.jpeg"> -->
+    </div>
+</div>
+<br>
+<br>
+<br>
+<br>
+
+<!--------------------------Contact----------------->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i>dakurishivasai@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i>6305064212</p>
+                <div class="social-icons">
+                    <a href="https://github.com/shivasai322"><i class="fa-brands fa-github"></i></i></a>
+                    <a href="http://x.com/ShivaSai1263557"><i class="fab fa-twitter-square"></i></a>
+                    <!-- <a href="https://www.instagram.com/sohan_meghraj?igsh=MWVnZmkwM2FnemxzZg=="><i class="fab fa-instagram"></i></a> -->
+                    <a href="https://www.linkedin.com/in/shiva-sai-dakuri-b22682357"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <!-- <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div> -->
+        </div>
+    </div>
+    <div class="copyright">
+        <p>Designed and Developed by shivasai<br>Copyright &#169; 2025 SM</p>
+    </div>
+</div>
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+        }
+</script> 
+  <script>
+    // const scriptURL = 'https://script.google.com/macros/s/AKfycbz5Wf_iDUrms8MGty2sV_-dVUHbZdqCMaK9D6m8LJ5X_CpBmzfsLN6FTQelAIR2EoBw/exec'
+//     const form = document.forms['submit-to-google-sheet']
+//     const msg=document.getElementById("msg")
+  
+//     form.addEventListener('submit', e => {
+//       e.preventDefault()
+//       fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+//         .then(response => {
+//             msg.innerHTML="Message sent successfully"
+//             setTimeout(function(){
+//                 msg.innerHTML=""
+//             },5000)
+//             form.reset()
+//         })
+//         .catch(error => console.error('Error!', error.message))
+//     })
+//   </script> 
+// <script>
+//     var sidemenu=document.getElementById("sidemenu");
+//     function openmenu(){
+//         sidemenu.style.right="0";
+//     }
+//     function closemenu(){
+//         sidemenu.style.right="-200px";
+//     }
+// </script>
+// </body>
+// </html>
